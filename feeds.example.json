@@ -1,0 +1,73 @@
+{
+  "max_items_per_feed": 6,
+  "max_total_items": 35,
+  "feed_timeout_sec": 15,
+  "similarity_threshold": 0.45,
+  "watchlist_keywords": [
+    "nepal",
+    "kathmandu",
+    "ai",
+    "cyber",
+    "vulnerability",
+    "zero-day",
+    "quantum",
+    "china",
+    "russia"
+  ],
+  "feeds": [
+    {
+      "name": "BBC World",
+      "category": "World",
+      "tier": "wire",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "name": "Al Jazeera",
+      "category": "World",
+      "tier": "wire",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "name": "The Kathmandu Post",
+      "category": "Nepal",
+      "tier": "primary",
+      "url": "https://kathmandupost.com/rss"
+    },
+    {
+      "name": "Online Khabar",
+      "category": "Nepal",
+      "tier": "primary",
+      "url": "https://english.onlinekhabar.com/feed"
+    },
+    {
+      "name": "Ars Technica AI",
+      "category": "AI & Tech",
+      "tier": "tech",
+      "url": "https://arstechnica.com/ai/feed/"
+    },
+    {
+      "name": "TechCrunch",
+      "category": "AI & Tech",
+      "tier": "tech",
+      "url": "https://techcrunch.com/feed/"
+    },
+    {
+      "name": "Ars Technica Security",
+      "category": "Cybersecurity",
+      "tier": "security",
+      "url": "https://arstechnica.com/security/feed/"
+    },
+    {
+      "name": "CISA Advisories",
+      "category": "Cybersecurity",
+      "tier": "primary",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+    },
+    {
+      "name": "BBC Business",
+      "category": "Business",
+      "tier": "wire",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+    }
+  ]
+}
